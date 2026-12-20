@@ -4,7 +4,7 @@
   "type": "module",
   "main": "index.js",
   "description": "DeepSeek Harness 插件：在输入框右下角的模型胶囊左侧显示当前供应商名称的灰色胶囊徽章。纯客户端，零源码改动。",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Winter-And-You-Gone/dsh-provider-badge.git"
